@@ -1,0 +1,4 @@
+{"timestamp": 1766858408.5484393, "node": "UserInputNode", "input": {"topic": "does god exist"}, "output": {"topic": "does god exist"}}
+{"timestamp": 1766858408.5504463, "node": "RoundsController", "input": {"round": 1}, "output": {}}
+{"timestamp": 1766858408.5514433, "node": "Scientist", "input": {"prompt": "\nYou are Scientist.\nPersona: You are a careful scientist who values evidence, risk analysis, and empirical validation.\n\n\nDebate topic: does god exist\nRelevant context: []\n\nRules:\n- Provide ONE clear argument.\n- Do NOT repeat earlier ideas.\n- Stay coherent and on-topic.\n"}, "output": {"response": "Ethical frameworks emerge naturally without government restriction."}}
+{"timestamp": 1766858408.554441, "node": "MemoryNode.update", "input": {"round": 2}, "output": {"turns": [{"round": 2, "agent": "Scientist", "text": "Ethical frameworks emerge naturally without government restriction.", "meta": {}}], "summary": ""}}

@@ -1,0 +1,6 @@
+personas:
+  agentA: persona_templates/scientist.txt
+  agentB: persona_templates/philosopher.txt
+
+logging:
+  path: debate_log.jsonl
